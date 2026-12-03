@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-25T17:14:19.899618+00:00",
+  "generated_at": "2026-12-03T14:24:29.617412+00:00",
   "scores_checked_at": "2026-12-03T10:07:59.666843+00:00",
   "weeks": [
     {
@@ -2249,6 +2249,169 @@
           "actual_winner": "CAR",
           "pregame_eligible": true,
           "kickoff_at": "2026-12-01T01:15:00+00:00"
+        }
+      ]
+    },
+    {
+      "season": 2026,
+      "week": 13,
+      "provenance": "generated forecast",
+      "model_data_through_week": 12,
+      "captured_at": "2026-12-03T14:24:23.011197+00:00",
+      "games": [
+        {
+          "away": "KC",
+          "home": "LAR",
+          "pick": "KC",
+          "away_score": 21.0,
+          "home_score": 17.0,
+          "confidence": 59.9,
+          "actual_away": null,
+          "actual_home": null,
+          "actual_winner": ""
+        },
+        {
+          "away": "BUF",
+          "home": "NE",
+          "pick": "BUF",
+          "away_score": 27.0,
+          "home_score": 22.0,
+          "confidence": 74.3,
+          "actual_away": null,
+          "actual_home": null,
+          "actual_winner": ""
+        },
+        {
+          "away": "CAR",
+          "home": "MIN",
+          "pick": "MIN",
+          "away_score": 15.0,
+          "home_score": 18.0,
+          "confidence": 70.6,
+          "actual_away": null,
+          "actual_home": null,
+          "actual_winner": ""
+        },
+        {
+          "away": "CIN",
+          "home": "CLE",
+          "pick": "CIN",
+          "away_score": 24.0,
+          "home_score": 20.0,
+          "confidence": 70.5,
+          "actual_away": null,
+          "actual_home": null,
+          "actual_winner": ""
+        },
+        {
+          "away": "DET",
+          "home": "ATL",
+          "pick": "DET",
+          "away_score": 31.0,
+          "home_score": 23.0,
+          "confidence": 67.9,
+          "actual_away": null,
+          "actual_home": null,
+          "actual_winner": ""
+        },
+        {
+          "away": "GB",
+          "home": "NO",
+          "pick": "GB",
+          "away_score": 28.0,
+          "home_score": 21.0,
+          "confidence": 69.3,
+          "actual_away": null,
+          "actual_home": null,
+          "actual_winner": ""
+        },
+        {
+          "away": "HOU",
+          "home": "PIT",
+          "pick": "PIT",
+          "away_score": 20.0,
+          "home_score": 21.0,
+          "confidence": 56.5,
+          "actual_away": null,
+          "actual_home": null,
+          "actual_winner": ""
+        },
+        {
+          "away": "JAX",
+          "home": "CHI",
+          "pick": "JAX",
+          "away_score": 21.0,
+          "home_score": 20.0,
+          "confidence": 54.6,
+          "actual_away": null,
+          "actual_home": null,
+          "actual_winner": ""
+        },
+        {
+          "away": "LAC",
+          "home": "TB",
+          "pick": "TB",
+          "away_score": 21.0,
+          "home_score": 23.0,
+          "confidence": 70.2,
+          "actual_away": null,
+          "actual_home": null,
+          "actual_winner": ""
+        },
+        {
+          "away": "MIA",
+          "home": "DEN",
+          "pick": "DEN",
+          "away_score": 14.0,
+          "home_score": 24.0,
+          "confidence": 78.6,
+          "actual_away": null,
+          "actual_home": null,
+          "actual_winner": ""
+        },
+        {
+          "away": "PHI",
+          "home": "ARI",
+          "pick": "PHI",
+          "away_score": 25.0,
+          "home_score": 22.0,
+          "confidence": 67.0,
+          "actual_away": null,
+          "actual_home": null,
+          "actual_winner": ""
+        },
+        {
+          "away": "SF",
+          "home": "NYG",
+          "pick": "SF",
+          "away_score": 24.0,
+          "home_score": 18.0,
+          "confidence": 69.9,
+          "actual_away": null,
+          "actual_home": null,
+          "actual_winner": ""
+        },
+        {
+          "away": "WAS",
+          "home": "TEN",
+          "pick": "WAS",
+          "away_score": 29.0,
+          "home_score": 21.0,
+          "confidence": 66.2,
+          "actual_away": null,
+          "actual_home": null,
+          "actual_winner": ""
+        },
+        {
+          "away": "DAL",
+          "home": "SEA",
+          "pick": "SEA",
+          "away_score": 21.0,
+          "home_score": 25.0,
+          "confidence": 69.6,
+          "actual_away": null,
+          "actual_home": null,
+          "actual_winner": ""
         }
       ]
     }
