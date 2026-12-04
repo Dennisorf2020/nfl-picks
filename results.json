@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generated_at": "2026-12-03T14:24:29.617412+00:00",
-  "scores_checked_at": "2026-12-03T10:07:59.666843+00:00",
+  "scores_checked_at": "2026-12-04T07:11:27.437131+00:00",
   "weeks": [
     {
       "season": 2026,
@@ -2266,9 +2266,9 @@
           "away_score": 21.0,
           "home_score": 17.0,
           "confidence": 59.9,
-          "actual_away": null,
-          "actual_home": null,
-          "actual_winner": ""
+          "actual_away": 17.0,
+          "actual_home": 10.0,
+          "actual_winner": "KC"
         },
         {
           "away": "BUF",
