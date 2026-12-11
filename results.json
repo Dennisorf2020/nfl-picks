@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generated_at": "2026-12-08T20:39:34.079512+00:00",
-  "scores_checked_at": "2026-12-11T01:58:06.912226+00:00",
+  "scores_checked_at": "2026-12-11T17:59:45.458221+00:00",
   "weeks": [
     {
       "season": 2026,
@@ -2429,9 +2429,9 @@
           "away_score": 17.0,
           "home_score": 15.0,
           "confidence": 67.2,
-          "actual_away": null,
-          "actual_home": null,
-          "actual_winner": ""
+          "actual_away": 10.0,
+          "actual_home": 9.0,
+          "actual_winner": "MIN"
         },
         {
           "away": "ATL",
