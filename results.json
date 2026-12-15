@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generated_at": "2026-12-08T20:39:34.079512+00:00",
-  "scores_checked_at": "2026-12-14T23:24:08.017243+00:00",
+  "scores_checked_at": "2026-12-15T17:00:14.516899+00:00",
   "weeks": [
     {
       "season": 2026,
@@ -2583,9 +2583,9 @@
           "away_score": 16.0,
           "home_score": 19.0,
           "confidence": 69.4,
-          "actual_away": null,
-          "actual_home": null,
-          "actual_winner": ""
+          "actual_away": 9.0,
+          "actual_home": 27.0,
+          "actual_winner": "JAX"
         }
       ]
     }
