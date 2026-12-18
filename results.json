@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generated_at": "2026-12-16T14:25:49.815822+00:00",
-  "scores_checked_at": "2026-12-18T02:07:48.634704+00:00",
+  "scores_checked_at": "2026-12-18T08:28:52.341144+00:00",
   "weeks": [
     {
       "season": 2026,
@@ -2603,9 +2603,9 @@
           "away_score": 35.0,
           "home_score": 23.0,
           "confidence": 75.1,
-          "actual_away": null,
-          "actual_home": null,
-          "actual_winner": ""
+          "actual_away": 31.0,
+          "actual_home": 21.0,
+          "actual_winner": "SF"
         },
         {
           "away": "CHI",
