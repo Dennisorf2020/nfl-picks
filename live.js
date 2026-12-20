@@ -50,7 +50,38 @@
     return encodeURI(('https://kalshi.com/markets/kxnflgame/'+slug+'/kxnflgame-'+d.year+d.month+d.day+abbr(g.a)+abbr(g.h)).toLowerCase());
   }
 
+  // Compare consecutive feed updates, independent of filters and open details.
+  const observations=new Map(), notices=new Map();
+  function paintBorder(panel) {
+    const g=panel.game, notice=notices.get(g.id);
+    panel.card.dataset.alert=g.red?'red':notice?'yellow':'';
+    panel.card.querySelector('.lcNotice').textContent=notice?.label||'';
+  }
+  function highlight(id,label) {
+    const old=notices.get(id);
+    if(old?.label==='Score' && label!=='Score') return;
+    clearTimeout(old?.timer);
+    const repaint=()=>{const panel=panels.get(id);if(panel)paintBorder(panel);};
+    const timer=setTimeout(()=>{notices.delete(id);repaint();},60000);
+    notices.set(id,{label,timer});
+    repaint();
+  }
+  function checkChanges(g) {
+    const prev=observations.get(g.id);
+    const now=Date.now();
+    const home=g.prob?.homeWinPercentage;
+    const live=g.state==='in';
+    const score=[g.as,g.hs].map(v=>v==null||v===''?NaN:Number(v));
+    if(prev && now-prev.time<120000 && (live||prev.live)){
+      if(score.some((v,i)=>v>prev.score[i])) highlight(g.id,'Score');
+      else if(live && prev.live && Number.isFinite(home) && Number.isFinite(prev.home)
+          && Math.abs(home-prev.home)>=0.1-1e-9) highlight(g.id,'ESPN swing');
+    }
+    observations.set(g.id,{time:now,score,home,live});
+  }
+
   function summary(g,panel) {
+    paintBorder(panel);
     const p=g.pick, live=g.state==='in';
     const row=(team,proj,score)=>`<div class="lcRow"><b>${esc(team)} <small>${esc(names[team])}</small></b><span>${fmt(proj)}</span><strong>${g.state==='pre'?'—':esc(score)}</strong></div>`;
     const prob=wp(g,g.prob) ?? panel.points?.at(-1)?.value;
@@ -66,7 +97,7 @@
   function create(g) {
     const card=document.createElement('article');
     card.className='lcCard';
-    card.innerHTML=`<div class="lcHead"></div><details><summary>Win probability & play-by-play</summary>
+    card.innerHTML=`<div class="lcNotice"></div><div class="lcHead"></div><details><summary>Win probability & play-by-play</summary>
       <small role="status"></small><div class="lcPlot"></div><div class="lcTip"></div>
       <select aria-label="Filter plays"><option>All plays</option><option>Scoring</option><option>Turnovers</option><option>Big swings</option></select>
       <div class="lcPlays" tabindex="0"></div></details>
@@ -185,6 +216,7 @@
       const b=await read('scoreboard');
       const order={in:0,pre:1,post:2};
       games=b.events.filter(e=>/^\d+$/.test(e.id)).map(normalize).sort((a,b)=>order[a.state]-order[b.state]||Date.parse(a.time)-Date.parse(b.time));
+      games.forEach(checkChanges);
       updated=clock();
       const count=games.filter(g=>g.state==='in').length;
       $('liveCount').textContent=count?'● '+count:'';
