@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="NFL ROBOT">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; object-src 'none'">
-<title>NFL Prediction Lab</title><link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://site.api.espn.com; base-uri 'none'; object-src 'none'">
+<title>NFL Prediction Lab</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="live.css"><script src="app.js?v=live1" defer></script><script src="live.js" defer></script>
 </head>
 <body>
 <header><a class="brand" href="./" aria-label="NFL ROBOT home"><span class="brand-icon">N<span>↑</span></span><span>NFL <b>ROBOT</b><small>PICKS, SCORES, RECORD.</small></span></a><span class="edition">NFL_RiskRanker_V3_1 <i>•</i> <span id="seasonLabel">SEASON</span></span></header>
@@ -12,7 +12,7 @@
 <div class="hero"><div><p class="eyebrow">WEEKLY INTELLIGENCE / SEASON TRACKER</p><h1>NFL<br><span>Robot</span></h1></div><div class="hero-mark" aria-hidden="true"><span>01—18</span><div class="field"><i></i><i></i><i></i><b>NFL<br>LAB</b><i></i><i></i><i></i></div></div></div><div class="status-bar"><span><span class="dot"></span> PUBLISHED RESULTS <span id="updated">Loading…</span></span><button id="refresh" type="button">Refresh results ↻</button></div>
 <p id="error" role="alert" hidden></p>
 <section class="metrics" aria-label="Season record"><article><span>ALL PUBLISHED PICKS</span><strong id="allRecord">—</strong><small id="allCaption">Loading season record</small></article><article class="highlight"><span>PREGAME RECORD</span><strong id="pregameRecord">—</strong><small id="pregameCaption">Saved before the games</small></article><article><span>OVERALL HIT RATE</span><strong id="accuracy">—</strong><small>Correct picks / graded picks</small></article><article><span>WEEKS PUBLISHED</span><strong id="weekCount">—</strong><small id="pending">—</small></article></section>
-<nav class="tabs" aria-label="Dashboard views"><button id="picksTab" class="active" aria-pressed="true">Weekly picks</button><button id="recordTab" aria-pressed="false">Season record</button><button id="eloTab" aria-pressed="false">Elo rankings</button></nav>
+<nav class="tabs" aria-label="Dashboard views"><button id="picksTab" class="active" aria-pressed="true">Weekly picks</button><button id="liveTab" aria-pressed="false">Live games <span id="liveCount"></span></button><button id="recordTab" aria-pressed="false">Season record</button><button id="eloTab" aria-pressed="false">Elo rankings</button></nav>
 <section id="picksView"><div class="section-heading"><div><p class="eyebrow" id="weekEyebrow">THE MATCHUPS</p><h2 id="weekHeading">Weekly picks</h2></div><div class="selectors"><label>Season<select id="season"></select></label><label>Week<select id="week"></select></label></div></div>
 <div class="week-summary"><span id="weekSource"></span><b id="weekRecord"></b></div><p class="note" id="provenanceNote"></p>
 <div class="toolbar"><label class="search"><span>⌕</span><input id="search" type="search" placeholder="Search a team…" aria-label="Search teams"></label><label class="filter-label">Show<select id="outcome"><option value="all">All results</option><option value="win">Correct picks</option><option value="loss">Missed picks</option><option value="pending">Pending</option></select></label><button id="download" class="quiet">Download picks ↓</button></div>
@@ -45,6 +45,15 @@
 </div>
 <!-- END STATIC WEEKLY PREDICTIONS -->
 </div><p id="empty" class="empty" hidden>No matchups match your filters.</p></section>
+<section id="liveView" hidden>
+  <div class="section-heading"><div><p class="eyebrow" id="lcWeek">NFL / ESPN</p><h2>Live games</h2></div>
+  <button id="lcRefresh">Refresh ↻</button></div>
+  <p id="lcStatus" role="status">Checking ESPN…</p>
+  <div id="lcStats"></div>
+  <div id="lcTools"><select id="lcFilter" aria-label="Games to show"><option value="all">All games</option><option value="in">Live only</option><option value="red">Red zone</option><option value="pre">Upcoming</option><option value="post">Finished</option></select>
+  <span>Projection includes completed and active picks only. Official records stay separate.</span></div>
+  <div id="lcList"></div>
+</section>
 <section id="recordView" hidden><div class="section-heading"><div><p class="eyebrow">THE FULL PICTURE</p><h2>Season record</h2></div></div><p class="note">Weekly records for published predictions. Pick history is shown for each week.</p><div class="table-wrap"><table><thead><tr><th>Week</th><th>Record</th><th>Hit rate</th><th>Pending</th><th>Pick history</th></tr></thead><tbody id="recordRows"></tbody></table></div></section>
 <section id="eloView" hidden>
 <div class="section-heading"><div><p class="eyebrow">ALL 32 TEAMS / ENTERING-WEEK RATINGS</p><h2 id="eloHeading">Elo rankings</h2></div><div class="selectors"><label>Season<select id="eloSeason"></select></label><label>Entering week<select id="eloWeek"></select></label></div></div>

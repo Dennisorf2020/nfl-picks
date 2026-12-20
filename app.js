@@ -12,7 +12,7 @@ function pregameEligible(w,g){return typeof g.pregame_eligible==='boolean'?g.pre
 function publicationLabel(w){const n=w.games.filter(g=>pregameEligible(w,g)).length;return n===w.games.length?'Pregame snapshot':n===0?'Late publication':'Mixed publication';}
 function weeks(){return payload.weeks.filter(w=>w.season===selectedSeason);}
 function current(){return weeks().find(w=>w.week===selectedWeek);}
-function view(which){for(const v of ['picks','record','elo']){$(v+'View').hidden=v!==which; $(v+'Tab').classList.toggle('active',v===which);$(v+'Tab').setAttribute('aria-pressed',String(v===which));}}
+function view(which){for(const v of ['picks','live','record','elo']){$(v+'View').hidden=v!==which; $(v+'Tab').classList.toggle('active',v===which);$(v+'Tab').setAttribute('aria-pressed',String(v===which));}document.dispatchEvent(new Event('dashboardview'));}
 function render(){
  const ws=weeks(),all=record(ws.flatMap(w=>w.games)),pregame=record(ws.flatMap(w=>w.games.filter(g=>pregameEligible(w,g))));
  $('seasonLabel').textContent=selectedSeason+' SEASON';$('allRecord').textContent=recordText(all);$('allCaption').textContent=ws.some(w=>w.games.some(g=>!pregameEligible(w,g)))?'Mixed history · see week labels':'Pregame predictions';$('pregameRecord').textContent=recordText(pregame);$('pregameCaption').textContent=`${pregame.wins+pregame.losses+pregame.ties} graded pregame picks`;$('accuracy').textContent=all.accuracy===null?'—':fmt(all.accuracy)+'%';$('weekCount').textContent=String(ws.length).padStart(2,'0');$('pending').textContent=all.pending+' picks awaiting a final';
@@ -22,6 +22,7 @@ function render(){
  $('recordRows').innerHTML=ws.map(w=>{const r=record(w.games);return `<tr><td><button data-week="${w.week}" aria-label="View week ${w.week} picks">Week ${w.week} ↗</button></td><td>${recordText(r)}</td><td>${r.accuracy===null?'—':fmt(r.accuracy)+'%'}</td><td>${r.pending}</td><td>${esc(publicationLabel(w))} · ${w.games.filter(g=>pregameEligible(w,g)).length}/${w.games.length} pregame</td></tr>`;}).join('');
  for(const button of $('recordRows').querySelectorAll('button'))button.onclick=()=>{selectedWeek=Number(button.dataset.week);render();view('picks');};
  renderGames();
+ document.dispatchEvent(new Event('picksloaded'));
 }
 function renderGames(){
  const w=current();if(!w)return;const rec=record(w.games);
