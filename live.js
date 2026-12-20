@@ -13,6 +13,14 @@
     return res.json();
   }
 
+  function downLabel(s) {
+    const words=['','1st','2nd','3rd','4th'];
+    const text=String(s.shortDownDistanceText || s.downDistanceText || '').split(/\s+at\s+/i)[0].trim();
+    if(/^[1-4](st|nd|rd|th)\s*(?:&|and)\s*(?:\d+|goal|inches|short)$/i.test(text))return text;
+    if(!words[s.down] || s.distance==null || !(Number(s.distance)>0))return '';
+    return words[s.down]+' & '+(s.isGoalToGo?'Goal':Number(s.distance));
+  }
+
   function normalize(e) {
     const c = e.competitions[0], team = side => c.competitors.find(t=>t.homeAway===side);
     const away=team('away'), home=team('home'), s=c.situation || {};
@@ -26,6 +34,7 @@
       time:e.date, status:state==='pre' && e.status.type.name==='STATUS_SCHEDULED' ? date(e.date) : e.status.type.shortDetail,
       as:away.score, hs:home.score, red:state==='in' && s.isRedZone,
       possession:state==='in' && e.status.type.name!=='STATUS_HALFTIME' && poss ? code(poss.team.abbreviation) : null,
+      downLabel:downLabel(s),
       field:[poss && code(poss.team.abbreviation),s.downDistanceText].filter(Boolean).join(' · '),
       last:s.lastPlay, prob:s.lastPlay?.probability};
   }
@@ -88,7 +97,7 @@
     paintBorder(panel);
     const p=g.pick, live=g.state==='in';
     const ball='<span class="good lcBall" role="img" aria-label="Has possession" title="Has possession">●</span>';
-    const row=(team,proj,score)=>`<div class="lcRow"><b>${esc(team)}${g.possession===team?'&nbsp;'+ball:''} <small>${esc(names[team])}</small></b><span>${fmt(proj)}</span><strong>${g.state==='pre'?'—':esc(score)}</strong></div>`;
+    const row=(team,proj,score)=>`<div class="lcRow"><b>${esc(team)}${g.possession===team?'&nbsp;'+ball+(g.downLabel?`<span class="lcDown">${esc(g.downLabel)}</span>`:''):''} <small>${esc(names[team])}</small></b><span>${fmt(proj)}</span><strong>${g.state==='pre'?'—':esc(score)}</strong></div>`;
     const prob=wp(g,g.prob) ?? panel.points?.at(-1)?.value;
     const outcome=['Leading','Correct'].includes(g.result)?'good':['Missed','Trailing'].includes(g.result)?'bad':'';
     panel.head.innerHTML=`<div class="lcTop"><b class="${live?'good':''}">${live?'● LIVE · ':''}${esc(g.status)} ${g.red?' · RED ZONE':''}</b><span>Model</span><span>Score</span></div>

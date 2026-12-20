@@ -124,3 +124,18 @@ main:has(#liveView:not([hidden])) .tabs {margin:15px 0}
  .lcPlot svg {font-size:14px;max-height:290px}
  .lcPlot {max-width:830px;margin-inline:auto}
 }
+
+.lcRow b .lcDown {
+  display:inline-block; vertical-align:middle; white-space:nowrap;
+  margin:-2px 2px 0 3px; padding:2px 5px; border-radius:4px;
+  font:700 12px/1.35 system-ui,sans-serif; color:var(--lime); background:#273823;
+}
+@container(max-width:360px){
+  .lcRow b:has(.lcDown) small {display:none}
+  .lcRow b .lcDown {font-size:11px;margin-left:1px;padding-inline:3px}
+}
+@container(max-width:245px){
+  .lcRow:has(.lcDown) b {font-size:15px}
+  .lcRow:has(.lcDown),.lcTop {grid-template-columns:minmax(0,1fr) 42px 42px}
+  .lcRow:not(:has(.lcDown)) {grid-template-columns:minmax(0,1fr) 42px 42px}
+}
