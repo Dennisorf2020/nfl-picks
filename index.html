@@ -4,7 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="NFL ROBOT">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://site.api.espn.com; base-uri 'none'; object-src 'none'">
-<title>NFL Prediction Lab</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="live.css?v=pos2"><script src="app.js?v=live1" defer></script><script src="live.js?v=pos2" defer></script>
+<title>NFL Prediction Lab</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="live.css?v=grid3"><script src="app.js?v=live1" defer></script><script src="live.js?v=grid3" defer></script>
 </head>
 <body>
 <header><a class="brand" href="./" aria-label="NFL ROBOT home"><span class="brand-icon">N<span>↑</span></span><span>NFL <b>ROBOT</b><small>PICKS, SCORES, RECORD.</small></span></a><span class="edition">NFL_RiskRanker_V3_1 <i>•</i> <span id="seasonLabel">SEASON</span></span></header>
@@ -51,6 +51,7 @@
   <p id="lcStatus" role="status">Checking ESPN…</p>
   <div id="lcStats"></div>
   <div id="lcTools"><select id="lcFilter" aria-label="Games to show"><option value="all">All games</option><option value="in">Live only</option><option value="red">Red zone</option><option value="pre">Upcoming</option><option value="post">Finished</option></select>
+  <label>Cards per row <select id="lcColumns"><option value="0">Auto</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option></select></label>
   <span>Projection includes completed and active picks only. Official records stay separate.</span></div>
   <div id="lcList"></div>
 </section>

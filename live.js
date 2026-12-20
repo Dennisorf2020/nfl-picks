@@ -239,6 +239,29 @@
   }
   $('liveTab').onclick=()=>view('live');
   $('lcRefresh').onclick=refresh;
+  // Preserve the preferred count when a window temporarily becomes narrower.
+  const columns=$('lcColumns'), sizeKey='nfl.live.columns';
+  let preferred=0;
+  try {
+    const saved=Number(localStorage.getItem(sizeKey));
+    if(Number.isInteger(saved) && saved>=1 && saved<=8) preferred=saved;
+  } catch {}
+  function sizeGrid() {
+    if(!list.clientWidth) return;
+    const limit=Math.min(8,Math.max(1,Math.floor((list.clientWidth+12)/252)));
+    const count=Math.min(preferred,limit);
+    if(count) list.dataset.columns=String(count);
+    else delete list.dataset.columns;
+    for(const opt of columns.options) opt.disabled=Number(opt.value)>limit;
+    columns.value=String(count);
+  }
+  columns.onchange=()=>{
+    preferred=Number(columns.value);
+    try {localStorage.setItem(sizeKey,String(preferred));} catch {}
+    sizeGrid();
+  };
+  new ResizeObserver(sizeGrid).observe(list);
+  document.addEventListener('dashboardview',sizeGrid);
   $('lcFilter').onchange=render;
   document.addEventListener('picksloaded',render);
   document.addEventListener('dashboardview',()=>{
