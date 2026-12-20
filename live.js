@@ -17,7 +17,10 @@
     const c = e.competitions[0], team = side => c.competitors.find(t=>t.homeAway===side);
     const away=team('away'), home=team('home'), s=c.situation || {};
     const a=code(away.team.abbreviation), h=code(home.team.abbreviation);
-    const poss = s.possession == null ? null : [away,home].find(t=>String(t.id ?? t.team.id)===String(s.possession));
+    // ESPN sometimes omits possession on returns. Only infer it with a new down.
+    const nextDown=s.down>=1 && s.down<=4 && s.downDistanceText;
+    const owner=s.possession ?? (nextDown && !s.lastPlay?.scoreValue ? s.lastPlay?.end?.team?.id : null);
+    const poss=owner==null ? null : [away,home].find(t=>String(t.id ?? t.team.id)===String(owner));
     const state=e.status.type.state;
     return {id:e.id, a,h, state, year:e.season.year, week:e.week.number, type:e.season.type,
       time:e.date, status:state==='pre' && e.status.type.name==='STATUS_SCHEDULED' ? date(e.date) : e.status.type.shortDetail,
