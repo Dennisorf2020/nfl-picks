@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generated_at": "2026-12-16T14:25:49.815822+00:00",
-  "scores_checked_at": "2026-12-20T20:38:11.347677+00:00",
+  "scores_checked_at": "2026-12-20T23:23:45.313432+00:00",
   "weeks": [
     {
       "season": 2026,
@@ -2636,9 +2636,9 @@
           "away_score": 21.0,
           "home_score": 24.0,
           "confidence": 68.1,
-          "actual_away": null,
-          "actual_home": null,
-          "actual_winner": ""
+          "actual_away": 22.0,
+          "actual_home": 21.0,
+          "actual_winner": "ATL"
         },
         {
           "away": "BAL",
@@ -2647,9 +2647,9 @@
           "away_score": 19.0,
           "home_score": 23.0,
           "confidence": 61.7,
-          "actual_away": null,
-          "actual_home": null,
-          "actual_winner": ""
+          "actual_away": 13.0,
+          "actual_home": 13.0,
+          "actual_winner": "TIE"
         },
         {
           "away": "CIN",
@@ -2658,9 +2658,9 @@
           "away_score": 29.0,
           "home_score": 26.0,
           "confidence": 65.9,
-          "actual_away": null,
-          "actual_home": null,
-          "actual_winner": ""
+          "actual_away": 20.0,
+          "actual_home": 45.0,
+          "actual_winner": "CAR"
         },
         {
           "away": "CLE",
@@ -2669,9 +2669,9 @@
           "away_score": 16.0,
           "home_score": 15.0,
           "confidence": 55.1,
-          "actual_away": null,
-          "actual_home": null,
-          "actual_winner": ""
+          "actual_away": 13.0,
+          "actual_home": 21.0,
+          "actual_winner": "NYG"
         },
         {
           "away": "DAL",
@@ -2713,9 +2713,9 @@
           "away_score": 28.0,
           "home_score": 29.0,
           "confidence": 59.4,
-          "actual_away": null,
-          "actual_home": null,
-          "actual_winner": ""
+          "actual_away": 14.0,
+          "actual_home": 20.0,
+          "actual_winner": "TEN"
         },
         {
           "away": "JAX",
@@ -2724,9 +2724,9 @@
           "away_score": 28.0,
           "home_score": 24.0,
           "confidence": 53.4,
-          "actual_away": null,
-          "actual_home": null,
-          "actual_winner": ""
+          "actual_away": 16.0,
+          "actual_home": 10.0,
+          "actual_winner": "JAX"
         },
         {
           "away": "MIA",
@@ -2735,9 +2735,9 @@
           "away_score": 21.0,
           "home_score": 29.0,
           "confidence": 77.3,
-          "actual_away": null,
-          "actual_home": null,
-          "actual_winner": ""
+          "actual_away": 7.0,
+          "actual_home": 28.0,
+          "actual_winner": "GB"
         },
         {
           "away": "NO",
@@ -2746,9 +2746,9 @@
           "away_score": 25.0,
           "home_score": 28.0,
           "confidence": 70.0,
-          "actual_away": null,
-          "actual_home": null,
-          "actual_winner": ""
+          "actual_away": 32.0,
+          "actual_home": 20.0,
+          "actual_winner": "NO"
         },
         {
           "away": "NYJ",
