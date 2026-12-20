@@ -17,11 +17,12 @@
     const c = e.competitions[0], team = side => c.competitors.find(t=>t.homeAway===side);
     const away=team('away'), home=team('home'), s=c.situation || {};
     const a=code(away.team.abbreviation), h=code(home.team.abbreviation);
-    const poss = [away,home].find(t=>String(t.id)===String(s.possession));
+    const poss = s.possession == null ? null : [away,home].find(t=>String(t.id ?? t.team.id)===String(s.possession));
     const state=e.status.type.state;
     return {id:e.id, a,h, state, year:e.season.year, week:e.week.number, type:e.season.type,
       time:e.date, status:state==='pre' && e.status.type.name==='STATUS_SCHEDULED' ? date(e.date) : e.status.type.shortDetail,
       as:away.score, hs:home.score, red:state==='in' && s.isRedZone,
+      possession:state==='in' && e.status.type.name!=='STATUS_HALFTIME' && poss ? code(poss.team.abbreviation) : null,
       field:[poss && code(poss.team.abbreviation),s.downDistanceText].filter(Boolean).join(' · '),
       last:s.lastPlay, prob:s.lastPlay?.probability};
   }
@@ -83,7 +84,8 @@
   function summary(g,panel) {
     paintBorder(panel);
     const p=g.pick, live=g.state==='in';
-    const row=(team,proj,score)=>`<div class="lcRow"><b>${esc(team)} <small>${esc(names[team])}</small></b><span>${fmt(proj)}</span><strong>${g.state==='pre'?'—':esc(score)}</strong></div>`;
+    const ball='<span class="good lcBall" role="img" aria-label="Has possession" title="Has possession">●</span>';
+    const row=(team,proj,score)=>`<div class="lcRow"><b>${esc(team)}${g.possession===team?'&nbsp;'+ball:''} <small>${esc(names[team])}</small></b><span>${fmt(proj)}</span><strong>${g.state==='pre'?'—':esc(score)}</strong></div>`;
     const prob=wp(g,g.prob) ?? panel.points?.at(-1)?.value;
     const outcome=['Leading','Correct'].includes(g.result)?'good':['Missed','Trailing'].includes(g.result)?'bad':'';
     panel.head.innerHTML=`<div class="lcTop"><b class="${live?'good':''}">${live?'● LIVE · ':''}${esc(g.status)} ${g.red?' · RED ZONE':''}</b><span>Model</span><span>Score</span></div>
