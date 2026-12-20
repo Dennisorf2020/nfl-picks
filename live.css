@@ -49,3 +49,42 @@
  .lcRow small {display:block}
  .lcRow {margin:8px 0}
 }
+
+/* Scoreboard layout only while the Live Games tab is active. */
+body:has(#liveView:not([hidden])) header,
+main:has(#liveView:not([hidden])) {max-width:2200px;padding-inline:clamp(12px,1.4vw,32px)}
+body:has(#liveView:not([hidden])) header {padding-block:12px}
+main:has(#liveView:not([hidden])) :is(.hero,.metrics,.status-bar) {display:none}
+main:has(#liveView:not([hidden])) .tabs {margin:15px 0}
+#liveView h2 {font-size:26px}
+#lcStatus {display:inline-block;margin:6px 14px 10px 0;font-size:12px}
+#lcStats div {padding:8px 12px}
+#lcStats strong {font-size:20px}
+#lcTools {margin:10px 0}
+#lcList {gap:12px;grid-template-columns:repeat(5,minmax(0,1fr))}
+@media(max-width:1439px){#lcList{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:1149px){#lcList{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:869px){#lcList{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:579px){#lcList{grid-template-columns:1fr}}
+.lcCard {padding:12px;border-radius:11px;container-type:inline-size}
+.lcTop,.lcRow {grid-template-columns:minmax(0,1fr) 48px 48px}
+.lcTop {font-size:11px;letter-spacing:0;margin-bottom:4px}
+.lcRow {font-size:17px;margin:0}
+.lcRow strong {font-size:22px}
+.lcOdds,.lcLinks,.lcLegend {gap:4px;margin-top:4px}
+.lcOdds {font-size:13px}
+.lcRow+.lcOdds,.lcCard details {margin-top:8px;padding-top:8px}
+.lcHead p {margin:6px 0 0;font-size:12px;line-height:17px;min-height:51px}
+.lcCard:not(:has(details[open])) .lcHead p {display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.lcCard summary {font-size:13px}
+.lcCard details small,.lcTip,.lcLinks,.lcPlays {font-size:12px}
+.lcCard details small {margin:5px 0}
+.lcLegend {font-size:12px}
+.lcCard svg {font-size:18px}
+.lcCard select,#lcTools select {padding-block:6px}
+.lcPlays span {float:none;margin-left:8px}
+@container(max-width:300px){
+ .lcCard .lcLegend {font-size:11px}
+ .lcRow small {font-size:11px}
+ .lcCard svg {font-size:21px}
+}
