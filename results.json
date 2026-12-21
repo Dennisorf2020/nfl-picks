@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generated_at": "2026-12-16T14:25:49.815822+00:00",
-  "scores_checked_at": "2026-12-21T02:35:20.546567+00:00",
+  "scores_checked_at": "2026-12-21T09:37:29.956865+00:00",
   "weeks": [
     {
       "season": 2026,
@@ -2702,9 +2702,9 @@
           "away_score": 18.0,
           "home_score": 17.0,
           "confidence": 51.2,
-          "actual_away": null,
-          "actual_home": null,
-          "actual_winner": ""
+          "actual_away": 27.0,
+          "actual_home": 24.0,
+          "actual_winner": "DET"
         },
         {
           "away": "IND",
