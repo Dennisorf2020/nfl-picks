@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generated_at": "2026-12-16T14:25:49.815822+00:00",
-  "scores_checked_at": "2026-12-22T01:49:50.638750+00:00",
+  "scores_checked_at": "2026-12-22T08:03:12.918813+00:00",
   "weeks": [
     {
       "season": 2026,
@@ -2768,9 +2768,9 @@
           "away_score": 18.0,
           "home_score": 22.0,
           "confidence": 75.1,
-          "actual_away": null,
-          "actual_home": null,
-          "actual_winner": ""
+          "actual_away": 23.0,
+          "actual_home": 20.0,
+          "actual_winner": "NE"
         }
       ]
     }
