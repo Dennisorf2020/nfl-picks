@@ -6348,7 +6348,495 @@
           }
         }
       ]
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "basis": "entering-week",
+      "generated_at": "2026-12-23T16:37:08.021531+00:00",
+      "teams": [
+        {
+          "team": "ARI",
+          "raw": {
+            "rank": 30,
+            "rating": 1428.1293808996809,
+            "rating_change": -10.256598265400044,
+            "position_change": -2
+          },
+          "network": {
+            "rank": 30,
+            "rating": 1418.8239211978791,
+            "rating_change": -11.889568976823512,
+            "position_change": -2
+          }
+        },
+        {
+          "team": "ATL",
+          "raw": {
+            "rank": 24,
+            "rating": 1464.6758011291104,
+            "rating_change": 11.44518832955714,
+            "position_change": 2
+          },
+          "network": {
+            "rank": 24,
+            "rating": 1453.0915148096942,
+            "rating_change": 10.217002136192605,
+            "position_change": 2
+          }
+        },
+        {
+          "team": "BAL",
+          "raw": {
+            "rank": 22,
+            "rating": 1480.0861117289762,
+            "rating_change": 2.3570522560094105,
+            "position_change": 1
+          },
+          "network": {
+            "rank": 22,
+            "rating": 1460.9234252192,
+            "rating_change": 4.126951924362402,
+            "position_change": 1
+          }
+        },
+        {
+          "team": "BUF",
+          "raw": {
+            "rank": 1,
+            "rating": 1643.6837633376638,
+            "rating_change": 9.205959528017502,
+            "position_change": 1
+          },
+          "network": {
+            "rank": 1,
+            "rating": 1630.2256922925455,
+            "rating_change": 11.594990426649929,
+            "position_change": 1
+          }
+        },
+        {
+          "team": "CAR",
+          "raw": {
+            "rank": 15,
+            "rating": 1519.3510605771737,
+            "rating_change": 11.093888136336545,
+            "position_change": 1
+          },
+          "network": {
+            "rank": 15,
+            "rating": 1504.331406082693,
+            "rating_change": 11.708336826882487,
+            "position_change": 1
+          }
+        },
+        {
+          "team": "CHI",
+          "raw": {
+            "rank": 5,
+            "rating": 1597.625851950926,
+            "rating_change": -9.205959528017502,
+            "position_change": -1
+          },
+          "network": {
+            "rank": 6,
+            "rating": 1585.5458270842412,
+            "rating_change": -4.906225103573661,
+            "position_change": -2
+          }
+        },
+        {
+          "team": "CIN",
+          "raw": {
+            "rank": 14,
+            "rating": 1535.3215389876837,
+            "rating_change": -11.093888136336545,
+            "position_change": -1
+          },
+          "network": {
+            "rank": 14,
+            "rating": 1514.1877275530835,
+            "rating_change": -10.354536281495257,
+            "position_change": 0
+          }
+        },
+        {
+          "team": "CLE",
+          "raw": {
+            "rank": 18,
+            "rating": 1496.6832852234684,
+            "rating_change": -10.539995455384314,
+            "position_change": -1
+          },
+          "network": {
+            "rank": 19,
+            "rating": 1473.8315781008828,
+            "rating_change": -9.087272845591087,
+            "position_change": -1
+          }
+        },
+        {
+          "team": "DAL",
+          "raw": {
+            "rank": 23,
+            "rating": 1473.477762636658,
+            "rating_change": -7.842997218446044,
+            "position_change": -1
+          },
+          "network": {
+            "rank": 23,
+            "rating": 1457.5074800447778,
+            "rating_change": -6.436860513982083,
+            "position_change": -1
+          }
+        },
+        {
+          "team": "DEN",
+          "raw": {
+            "rank": 3,
+            "rating": 1623.4842082923626,
+            "rating_change": 5.36238686179513,
+            "position_change": 0
+          },
+          "network": {
+            "rank": 3,
+            "rating": 1605.6240113563617,
+            "rating_change": 4.231832615912481,
+            "position_change": 0
+          }
+        },
+        {
+          "team": "DET",
+          "raw": {
+            "rank": 4,
+            "rating": 1609.8162353812736,
+            "rating_change": 10.031222478409745,
+            "position_change": 2
+          },
+          "network": {
+            "rank": 4,
+            "rating": 1592.680348225988,
+            "rating_change": 13.315723868738814,
+            "position_change": 3
+          }
+        },
+        {
+          "team": "GB",
+          "raw": {
+            "rank": 13,
+            "rating": 1549.2300446932445,
+            "rating_change": 6.583516980204422,
+            "position_change": 1
+          },
+          "network": {
+            "rank": 13,
+            "rating": 1534.223429940089,
+            "rating_change": 5.29385717427499,
+            "position_change": 0
+          }
+        },
+        {
+          "team": "HOU",
+          "raw": {
+            "rank": 16,
+            "rating": 1510.653552165958,
+            "rating_change": -8.392039907142589,
+            "position_change": -1
+          },
+          "network": {
+            "rank": 16,
+            "rating": 1491.889373276968,
+            "rating_change": -6.91052912425198,
+            "position_change": -1
+          }
+        },
+        {
+          "team": "IND",
+          "raw": {
+            "rank": 26,
+            "rating": 1452.2425461175244,
+            "rating_change": -12.045639317398809,
+            "position_change": -1
+          },
+          "network": {
+            "rank": 26,
+            "rating": 1431.4584309376328,
+            "rating_change": -14.599689383566783,
+            "position_change": -1
+          }
+        },
+        {
+          "team": "JAX",
+          "raw": {
+            "rank": 8,
+            "rating": 1583.7929783604725,
+            "rating_change": 8.392039907142589,
+            "position_change": 0
+          },
+          "network": {
+            "rank": 8,
+            "rating": 1564.4048082971872,
+            "rating_change": 8.637704187895906,
+            "position_change": 0
+          }
+        },
+        {
+          "team": "KC",
+          "raw": {
+            "rank": 12,
+            "rating": 1549.8487955604378,
+            "rating_change": -10.171008867106593,
+            "position_change": -2
+          },
+          "network": {
+            "rank": 12,
+            "rating": 1536.2914902348855,
+            "rating_change": -8.159877475398162,
+            "position_change": -1
+          }
+        },
+        {
+          "team": "LAC",
+          "raw": {
+            "rank": 25,
+            "rating": 1458.8962493570243,
+            "rating_change": -5.4381931507055015,
+            "position_change": -1
+          },
+          "network": {
+            "rank": 25,
+            "rating": 1445.5078686595955,
+            "rating_change": -2.2944187469443023,
+            "position_change": -1
+          }
+        },
+        {
+          "team": "LAR",
+          "raw": {
+            "rank": 9,
+            "rating": 1565.301539105352,
+            "rating_change": 7.842997218446044,
+            "position_change": 2
+          },
+          "network": {
+            "rank": 10,
+            "rating": 1552.5302361717231,
+            "rating_change": 6.577133848467383,
+            "position_change": 0
+          }
+        },
+        {
+          "team": "LV",
+          "raw": {
+            "rank": 29,
+            "rating": 1438.3145855526511,
+            "rating_change": -5.36238686179513,
+            "position_change": -2
+          },
+          "network": {
+            "rank": 27,
+            "rating": 1430.3641366952684,
+            "rating_change": -2.418501584001433,
+            "position_change": 0
+          }
+        },
+        {
+          "team": "MIA",
+          "raw": {
+            "rank": 31,
+            "rating": 1412.3907206122874,
+            "rating_change": -6.583516980204422,
+            "position_change": 0
+          },
+          "network": {
+            "rank": 31,
+            "rating": 1406.561563982189,
+            "rating_change": -6.313148944827162,
+            "position_change": 0
+          }
+        },
+        {
+          "team": "MIN",
+          "raw": {
+            "rank": 7,
+            "rating": 1590.8385739562207,
+            "rating_change": -10.031222478409745,
+            "position_change": -2
+          },
+          "network": {
+            "rank": 7,
+            "rating": 1580.2150794861273,
+            "rating_change": -7.132472145567135,
+            "position_change": -2
+          }
+        },
+        {
+          "team": "NE",
+          "raw": {
+            "rank": 10,
+            "rating": 1564.2487774318997,
+            "rating_change": 10.171008867106593,
+            "position_change": 2
+          },
+          "network": {
+            "rank": 9,
+            "rating": 1560.2891469318843,
+            "rating_change": 10.881504257633424,
+            "position_change": 0
+          }
+        },
+        {
+          "team": "NO",
+          "raw": {
+            "rank": 27,
+            "rating": 1444.002066437166,
+            "rating_change": 11.746520946998771,
+            "position_change": 2
+          },
+          "network": {
+            "rank": 28,
+            "rating": 1429.3175781232783,
+            "rating_change": 11.52427055668204,
+            "position_change": 1
+          }
+        },
+        {
+          "team": "NYG",
+          "raw": {
+            "rank": 17,
+            "rating": 1498.9836447022294,
+            "rating_change": 10.539995455384314,
+            "position_change": 4
+          },
+          "network": {
+            "rank": 17,
+            "rating": 1482.669552628506,
+            "rating_change": 10.16228950797995,
+            "position_change": 4
+          }
+        },
+        {
+          "team": "NYJ",
+          "raw": {
+            "rank": 28,
+            "rating": 1439.7254831440896,
+            "rating_change": 10.256598265400044,
+            "position_change": 2
+          },
+          "network": {
+            "rank": 29,
+            "rating": 1425.1081545455736,
+            "rating_change": 8.839561488367053,
+            "position_change": 1
+          }
+        },
+        {
+          "team": "PHI",
+          "raw": {
+            "rank": 19,
+            "rating": 1492.5338355830984,
+            "rating_change": -7.469406703936102,
+            "position_change": 0
+          },
+          "network": {
+            "rank": 18,
+            "rating": 1476.1568419214566,
+            "rating_change": -5.127991565392904,
+            "position_change": 1
+          }
+        },
+        {
+          "team": "PIT",
+          "raw": {
+            "rank": 11,
+            "rating": 1558.833604411089,
+            "rating_change": -2.3570522560094105,
+            "position_change": -2
+          },
+          "network": {
+            "rank": 11,
+            "rating": 1540.3423959939007,
+            "rating_change": -3.5136795516291386,
+            "position_change": 1
+          }
+        },
+        {
+          "team": "SEA",
+          "raw": {
+            "rank": 6,
+            "rating": 1597.34685989468,
+            "rating_change": 7.469406703936102,
+            "position_change": 1
+          },
+          "network": {
+            "rank": 5,
+            "rating": 1588.691662543049,
+            "rating_change": 6.141050807327247,
+            "position_change": 1
+          }
+        },
+        {
+          "team": "SF",
+          "raw": {
+            "rank": 2,
+            "rating": 1640.8768907108956,
+            "rating_change": 5.4381931507055015,
+            "position_change": -1
+          },
+          "network": {
+            "rank": 2,
+            "rating": 1626.5418797833818,
+            "rating_change": 4.586969528253576,
+            "position_change": -1
+          }
+        },
+        {
+          "team": "TB",
+          "raw": {
+            "rank": 21,
+            "rating": 1481.8179061744925,
+            "rating_change": -11.746520946998771,
+            "position_change": -1
+          },
+          "network": {
+            "rank": 21,
+            "rating": 1466.1788247098184,
+            "rating_change": -13.193761691314421,
+            "position_change": -1
+          }
+        },
+        {
+          "team": "TEN",
+          "raw": {
+            "rank": 32,
+            "rating": 1404.2439946725367,
+            "rating_change": 12.045639317398809,
+            "position_change": 0
+          },
+          "network": {
+            "rank": 32,
+            "rating": 1386.4497667855646,
+            "rating_change": 10.768474222582427,
+            "position_change": 0
+          }
+        },
+        {
+          "team": "WAS",
+          "raw": {
+            "rank": 20,
+            "rating": 1492.3504205189968,
+            "rating_change": -11.44518832955714,
+            "position_change": -2
+          },
+          "network": {
+            "rank": 20,
+            "rating": 1473.7659184557963,
+            "rating_change": -12.023246255141885,
+            "position_change": -3
+          }
+        }
+      ]
     }
   ],
-  "generated_at": "2026-12-16T14:25:51.836923+00:00"
+  "generated_at": "2026-12-23T16:37:11.213094+00:00"
 }
