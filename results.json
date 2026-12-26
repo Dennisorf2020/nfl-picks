@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generated_at": "2026-12-23T16:37:09.016813+00:00",
-  "scores_checked_at": "2026-12-26T00:14:53.609737+00:00",
+  "scores_checked_at": "2026-12-26T06:14:41.297508+00:00",
   "weeks": [
     {
       "season": 2026,
@@ -2799,9 +2799,9 @@
           "away_score": 21.0,
           "home_score": 20.0,
           "confidence": 64.5,
-          "actual_away": null,
-          "actual_home": null,
-          "actual_winner": ""
+          "actual_away": 24.0,
+          "actual_home": 20.0,
+          "actual_winner": "BUF"
         },
         {
           "away": "GB",
@@ -2821,9 +2821,9 @@
           "away_score": 17.0,
           "home_score": 21.0,
           "confidence": 65.5,
-          "actual_away": null,
-          "actual_home": null,
-          "actual_winner": ""
+          "actual_away": 13.0,
+          "actual_home": 20.0,
+          "actual_winner": "SEA"
         },
         {
           "away": "CIN",
