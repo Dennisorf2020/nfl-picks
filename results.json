@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generated_at": "2026-12-23T16:37:09.016813+00:00",
-  "scores_checked_at": "2026-12-27T01:28:06.108688+00:00",
+  "scores_checked_at": "2026-12-27T07:43:41.190231+00:00",
   "weeks": [
     {
       "season": 2026,
@@ -2843,9 +2843,9 @@
           "away_score": 13.0,
           "home_score": 18.0,
           "confidence": 70.4,
-          "actual_away": null,
-          "actual_home": null,
-          "actual_winner": ""
+          "actual_away": 17.0,
+          "actual_home": 10.0,
+          "actual_winner": "WAS"
         },
         {
           "away": "ARI",
