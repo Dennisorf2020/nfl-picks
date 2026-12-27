@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generated_at": "2026-12-23T16:37:09.016813+00:00",
-  "scores_checked_at": "2026-12-27T19:17:25.786219+00:00",
+  "scores_checked_at": "2026-12-27T22:58:19.603354+00:00",
   "weeks": [
     {
       "season": 2026,
@@ -2854,9 +2854,9 @@
           "away_score": 27.0,
           "home_score": 29.0,
           "confidence": 69.1,
-          "actual_away": null,
-          "actual_home": null,
-          "actual_winner": ""
+          "actual_away": 16.0,
+          "actual_home": 41.0,
+          "actual_winner": "NO"
         },
         {
           "away": "CAR",
@@ -2865,9 +2865,9 @@
           "away_score": 25.0,
           "home_score": 20.0,
           "confidence": 62.8,
-          "actual_away": null,
-          "actual_home": null,
-          "actual_winner": ""
+          "actual_away": 16.0,
+          "actual_home": 6.0,
+          "actual_winner": "CAR"
         },
         {
           "away": "CLE",
@@ -2876,9 +2876,9 @@
           "away_score": 22.0,
           "home_score": 20.0,
           "confidence": 55.4,
-          "actual_away": null,
-          "actual_home": null,
-          "actual_winner": ""
+          "actual_away": 20.0,
+          "actual_home": 23.0,
+          "actual_winner": "BAL"
         },
         {
           "away": "JAX",
@@ -2898,9 +2898,9 @@
           "away_score": 21.0,
           "home_score": 18.0,
           "confidence": 65.9,
-          "actual_away": null,
-          "actual_home": null,
-          "actual_winner": ""
+          "actual_away": 22.0,
+          "actual_home": 20.0,
+          "actual_winner": "LAC"
         },
         {
           "away": "NE",
@@ -2909,9 +2909,9 @@
           "away_score": 29.0,
           "home_score": 22.0,
           "confidence": 57.1,
-          "actual_away": null,
-          "actual_home": null,
-          "actual_winner": ""
+          "actual_away": 0.0,
+          "actual_home": 34.0,
+          "actual_winner": "NYJ"
         },
         {
           "away": "SF",
@@ -2931,9 +2931,9 @@
           "away_score": 27.0,
           "home_score": 24.0,
           "confidence": 62.8,
-          "actual_away": null,
-          "actual_home": null,
-          "actual_winner": ""
+          "actual_away": 26.0,
+          "actual_home": 9.0,
+          "actual_winner": "TB"
         },
         {
           "away": "TEN",
