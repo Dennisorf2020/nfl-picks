@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generated_at": "2026-12-23T16:37:09.016813+00:00",
-  "scores_checked_at": "2026-12-27T22:58:19.603354+00:00",
+  "scores_checked_at": "2026-12-28T02:46:15.572218+00:00",
   "weeks": [
     {
       "season": 2026,
@@ -2920,9 +2920,9 @@
           "away_score": 21.0,
           "home_score": 18.0,
           "confidence": 64.9,
-          "actual_away": null,
-          "actual_home": null,
-          "actual_winner": ""
+          "actual_away": 9.0,
+          "actual_home": 20.0,
+          "actual_winner": "KC"
         },
         {
           "away": "TB",
@@ -2942,9 +2942,9 @@
           "away_score": 27.0,
           "home_score": 31.0,
           "confidence": 62.7,
-          "actual_away": null,
-          "actual_home": null,
-          "actual_winner": ""
+          "actual_away": 10.0,
+          "actual_home": 16.0,
+          "actual_winner": "LV"
         },
         {
           "away": "NYG",
