@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generated_at": "2026-12-29T16:09:03.627410+00:00",
-  "scores_checked_at": "2027-01-01T03:19:24.452524+00:00",
+  "scores_checked_at": "2027-01-01T11:29:39.856911+00:00",
   "weeks": [
     {
       "season": 2026,
@@ -2973,9 +2973,9 @@
           "away_score": 26.0,
           "home_score": 32.0,
           "confidence": 73.5,
-          "actual_away": null,
-          "actual_home": null,
-          "actual_winner": ""
+          "actual_away": 30.0,
+          "actual_home": 37.0,
+          "actual_winner": "CIN"
         },
         {
           "away": "KC",
